@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered CV Builder",
+  "description": "An online application to create professional resumes with the help of AI. Users can input their information and use Gemini to generate professional summaries, job descriptions, and more, with a live preview of the final document.",
+  "requestFramePermissions": []
+}
